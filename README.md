@@ -7,7 +7,6 @@
 ##### Skils & learning
 
 <img src="https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white" />
-<img src="" />
 <img src="https://img.shields.io/badge/bitcoin-%232F3134.svg?style=for-the-badge&logo=bitcoin&logoColor=whitere)" />
 <img src="https://img.shields.io/badge/Duolingo-%234DC730.svg?style=for-the-badge&logo=Duolingo&logoColor=white" />
 <img src="https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" />
